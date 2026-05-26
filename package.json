@@ -1,0 +1,39 @@
+{
+  "name": "termius-local-export",
+  "version": "0.1.0",
+  "description": "Export locally stored Termius hosts into portable SSH manager formats.",
+  "type": "module",
+  "bin": {
+    "termius-local-export": "./bin/termius-local-export.js"
+  },
+  "files": [
+    "bin/",
+    "lib/"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "prepack": "npm test"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "termius",
+    "ssh",
+    "export",
+    "migration",
+    "cli"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZeroP27/termius-local-export.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ZeroP27/termius-local-export/issues"
+  },
+  "homepage": "https://github.com/ZeroP27/termius-local-export#readme"
+}
